@@ -23,7 +23,7 @@ Format your SD card to FAT32 or exFAT. Download the latest Swiss release from [h
 
 ## 4. Hardware installation
 
-![Wiring diagram](https://raw.githubusercontent.com/r3mko/PicoBoot-DX/main/assets/Wiring%20diagram.jpg)
+![Wiring diagram](https://raw.githubusercontent.com/r3mko/PicoBoot-DX/main/assets/images/Wiring%20diagram.jpg)
 
 * Install PicoBoot-DX on the fan assembly, behind front controller plate. Any other location like Serial Port 1 slot is not recommended and won't work reliably.
 * Use only official Raspberry Pi Pico/Pico W boards. Alternative boards are not supported.
