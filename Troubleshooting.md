@@ -4,7 +4,7 @@ In most cases this suggests there are issues with your SD card setup. Many peopl
 
 Starting with [PicoBoot v0.1](https://github.com/r3mko/PicoBoot-DX/releases/tag/v0.1) release you can hold D-Pad Down during boot to see debug output from iplboot. You should see similar output as shown below:
 
-![iplboot_debug_ouput](https://raw.githubusercontent.com/r3mko/PicoBoot-DX/main/assets/iplboot_debug_output.png)
+![iplboot_debug_ouput](https://raw.githubusercontent.com/r3mko/PicoBoot-DX/main/assets/images/iplboot_debug_output.png)
 
 ```
 Mounted GAMECUBE as sda
